@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B2341">
+  <meta name="description" content="Free, educational CIBIL and credit health guidance. No fees, no OTPs and no documents collected on ScoreClear.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://www.scoreclear.in/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/logo.jpg">
+  <title>ScoreClear | Free CIBIL & Credit Health Guidance</title>
+  <style>
+    :root{--navy:#0B2341;--green:#10B981;--paper:#FAF8F3;--white:#fff;--border:#E2E8F0;--muted:#475569;--ink:#14263d;--soft:#eef5f2;--shadow:0 16px 45px rgba(11,35,65,.08);--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(250,248,243,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(226,232,240,.85)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;text-decoration:none;min-width:175px}.brand img{width:190px;height:66px;object-fit:contain;object-position:left center}
+    .navlinks{display:flex;align-items:center;gap:26px}.navlinks a{text-decoration:none;font-size:14px;color:#334155;font-weight:650}.navlinks a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:999px;padding:13px 20px;text-decoration:none;font-weight:750;font-size:14px;cursor:pointer;transition:transform .18s ease,background .18s ease,border-color .18s ease;min-height:48px}
+    .btn:hover{transform:translateY(-1px)}.btn-primary{background:var(--navy);color:white}.btn-primary:hover{background:#12365f}.btn-green{background:var(--green);color:#062c26}.btn-outline{border-color:#cbd5e1;color:var(--navy);background:transparent}.btn-small{padding:10px 16px;min-height:42px}
+    .menu-btn{display:none;border:1px solid var(--border);background:white;color:var(--navy);border-radius:12px;padding:9px 12px}
+    .hero{padding:78px 0 46px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:58px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #cdeee1;background:#effaf5;color:#087a57;border-radius:999px;padding:8px 13px;font-size:12px;font-weight:800;letter-spacing:.035em}
+    .dot{width:7px;height:7px;background:var(--green);border-radius:50%}.hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;color:var(--navy);font-size:clamp(42px,5.6vw,68px);letter-spacing:-.045em;line-height:1.08;margin:22px 0 18px}.hero h1 span{color:#0b9c72}.hero-copy{max-width:610px;color:var(--muted);font-size:17px;line-height:1.75}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 26px}
+    .trustline{display:flex;gap:17px;flex-wrap:wrap;color:#334155;font-size:12px;font-weight:700}.trustline span{display:flex;align-items:center;gap:7px}.check{color:#0b9c72;font-weight:900}
+    .hero-card{background:white;border:1px solid var(--border);border-radius:28px;padding:30px;box-shadow:var(--shadow);position:relative}.hero-card:before{content:"";position:absolute;inset:-1px;border-radius:28px;border-top:3px solid var(--green);pointer-events:none}.mini-label{font-size:12px;color:#64748b;font-weight:800;text-transform:uppercase;letter-spacing:.09em}.hero-card h2{font-family:Georgia,serif;font-size:27px;line-height:1.2;color:var(--navy);font-weight:500;margin:12px 0}.hero-card p{color:var(--muted);font-size:14px}.metric{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-top:1px solid var(--border);font-size:14px}.metric strong{color:var(--navy)}.metric b{color:#07966b}.note{background:#f0f7f4;border-radius:14px;padding:14px;color:#245449;font-size:12px;margin-top:12px}
+    .trust-band{background:var(--navy);color:white;padding:21px 0}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;font-weight:700}.trust-icon{width:30px;height:30px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;color:#6ee7b7}
+    section{padding:82px 0}.section-head{max-width:660px;margin:0 auto 38px;text-align:center}.kicker{color:#07966b;text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:850}.section-head h2{font-family:Georgia,serif;color:var(--navy);font-weight:500;font-size:clamp(32px,4vw,46px);line-height:1.15;letter-spacing:-.025em;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .diagnostic{background:white;border:1px solid var(--border);border-radius:26px;padding:clamp(22px,4vw,42px);box-shadow:var(--shadow);max-width:820px;margin:auto}.progress-top{display:flex;align-items:center;justify-content:space-between;color:#64748b;font-size:12px;font-weight:750;margin-bottom:12px}.progress{height:6px;background:#edf1f4;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:var(--green);width:25%;transition:width .2s}
+    .step{display:none;padding-top:30px}.step.active{display:block}.step h3{font-family:Georgia,serif;font-size:27px;color:var(--navy);font-weight:500;margin:0 0 7px}.step-intro{color:var(--muted);font-size:14px;margin:0 0 22px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choice{border:1px solid var(--border);border-radius:15px;padding:17px;background:white;text-align:left;cursor:pointer;color:var(--ink);font-weight:700;min-height:72px;display:flex;align-items:center;gap:12px}.choice:hover,.choice.selected{border-color:var(--green);background:#f0fbf6}.choice .radio{width:18px;height:18px;border:1.5px solid #94a3b8;border-radius:50%;flex:0 0 18px}.choice.selected .radio{border:5px solid var(--green)}
+    .step-actions{display:flex;justify-content:space-between;gap:12px;margin-top:26px}.step-actions .btn{min-width:120px}.field{display:grid;gap:7px;margin:16px 0}.field label{font-size:13px;font-weight:750;color:var(--navy)}.field input{width:100%;border:1px solid #cbd5e1;border-radius:12px;padding:13px 14px;background:white;outline:none}.field input:focus{border-color:#0b9c72;box-shadow:0 0 0 3px rgba(16,185,129,.12)}.contact-options{display:flex;gap:10px}.contact-options button{border:1px solid var(--border);border-radius:12px;padding:10px 16px;background:white;color:var(--navy);font-weight:700;cursor:pointer}.contact-options button.selected{border-color:var(--green);background:#effaf5}.consent{display:flex;align-items:flex-start;gap:10px;color:#475569;font-size:12px;line-height:1.5;margin:17px 0}.consent input{margin-top:3px;accent-color:var(--green)}
+    .result{display:none;padding-top:28px}.result.show{display:block}.result h3{font:500 30px Georgia,serif;color:var(--navy);margin:0 0 8px}.result-intro{color:var(--muted);font-size:14px}.result-list{padding:0;list-style:none;display:grid;gap:10px;margin:20px 0}.result-list li{display:flex;gap:11px;background:#f7faf9;border:1px solid #e5efea;padding:13px;border-radius:12px;font-size:13px}.result-list li:before{content:"✓";color:#07966b;font-weight:900}.result-actions{display:flex;gap:10px;flex-wrap:wrap}.privacy-note{font-size:11px;color:#64748b;margin-top:16px}
+    .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card{background:white;border:1px solid var(--border);border-radius:20px;padding:26px}.number{width:42px;height:42px;border-radius:14px;background:#eaf8f1;color:#087a57;display:grid;place-items:center;font-weight:850}.info-card h3{font:500 22px Georgia,serif;color:var(--navy);margin:18px 0 9px}.info-card p{font-size:14px;color:var(--muted);margin:0}.info-card a{color:#087a57;font-weight:750}
+    .fd-section{background:#f1f5f2}.fd-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}.fd-copy h2{font:500 clamp(32px,4vw,45px)/1.15 Georgia,serif;color:var(--navy);margin:12px 0}.fd-copy p{color:var(--muted)}.fd-points{list-style:none;padding:0;display:grid;gap:12px}.fd-points li{display:flex;gap:10px;color:#334155;font-size:14px}.fd-box{background:white;border:1px solid var(--border);border-radius:24px;padding:28px;box-shadow:var(--shadow)}.fd-amount{font:500 44px Georgia,serif;color:var(--navy);margin:8px 0}.fd-box small{color:#64748b}.fd-box .note{margin-top:20px}
+    .faq-list{max-width:820px;margin:auto;display:grid;gap:10px}.faq-list details{background:white;border:1px solid var(--border);border-radius:14px;padding:18px 20px}.faq-list summary{font-weight:750;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:15px}.faq-list summary:after{content:"+";color:#07966b;font-size:20px;line-height:1}.faq-list details[open] summary:after{content:"−"}.faq-list p{color:var(--muted);font-size:14px;margin:13px 0 0}
+    .compliance{background:#fff;border:1px solid var(--border);border-left:4px solid var(--green);border-radius:14px;padding:22px;margin-top:32px;color:#475569;font-size:13px}.compliance strong{color:var(--navy)}
+    .cta-strip{background:var(--navy);color:white;padding:48px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta-inner h2{font:500 32px Georgia,serif;margin:0 0 7px}.cta-inner p{color:#cbd5e1;margin:0;font-size:14px}
+    footer{background:#071a31;color:#cbd5e1;padding:40px 0 24px}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.footer-brand img{width:180px;height:64px;object-fit:contain;object-position:left center;background:white;border-radius:8px}.footer-brand p{font-size:12px;color:#94a3b8;max-width:320px}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}.footer-links a{color:#dbeafe;text-decoration:none}.footer-disclaimer{border-top:1px solid rgba(203,213,225,.18);padding-top:20px;margin-top:28px;font-size:11px;color:#94a3b8}.copyright{font-size:11px;color:#64748b;margin-top:15px}
+    .hidden{display:none!important}.mobile-cta{display:none}
+    @media(max-width:850px){.hero-grid,.fd-grid{grid-template-columns:1fr;gap:32px}.hero{padding-top:55px}.hero-card{max-width:560px}.navlinks{gap:14px}.navlinks a{font-size:12px}.nav .btn{font-size:12px;padding:10px 13px}.brand img{width:160px}.trust-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.wrap{width:min(100% - 30px,1120px)}.nav{height:68px}.brand img{width:150px;height:58px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:18px 22px 22px;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{font-size:14px;padding:7px}.nav>.btn{display:none}.hero{padding:42px 0 35px}.hero h1{font-size:43px}.hero-copy{font-size:15px}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-card{padding:23px}.trust-grid{gap:13px}.trust-item{justify-content:flex-start;font-size:11px}.trust-band{padding:17px 0}section{padding:62px 0}.choices{grid-template-columns:1fr}.step h3{font-size:24px}.step-actions .btn{flex:1}.steps-grid{grid-template-columns:1fr}.fd-grid{gap:25px}.cta-inner{display:block}.cta-inner .btn{margin-top:20px;width:100%}.footer-top{display:block}.footer-links{margin-top:22px}.mobile-cta{display:block;position:fixed;z-index:15;bottom:0;left:0;right:0;padding:10px 15px calc(10px + env(safe-area-inset-bottom));background:rgba(250,248,243,.96);border-top:1px solid var(--border)}.mobile-cta .btn{width:100%}footer{padding-bottom:92px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="ScoreClear home"><img src="/logo.jpg" alt="ScoreClear — Free CIBIL Guidance" width="190" height="66"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="navlinks" id="navLinks" aria-label="Main navigation">
+      <a href="#how">How It Works</a><a href="#diagnostic">Free Check</a><a href="#fd-card">FD Card Guide</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="#diagnostic">Book Free Call</a>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> 100% FREE &nbsp;·&nbsp; ZERO DOCUMENTS &nbsp;·&nbsp; NO OTP ASKED</div>
+        <h1>Understand your credit.<br><span>Build it with clarity.</span></h1>
+        <p class="hero-copy">Straightforward CIBIL and credit-health education for people starting their credit journey or working to rebuild it. Understand your options, avoid misleading promises and take the next step at your own pace.</p>
+        <div class="hero-actions">
+          <a class="btn btn-green" href="#diagnostic">Start Free CIBIL Check <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="#diagnostic">Book Free Call on WhatsApp</a>
+        </div>
+        <div class="trustline"><span><b class="check">✓</b> No fees</span><span><b class="check">✓</b> No OTPs</span><span><b class="check">✓</b> No documents collected</span><span><b class="check">✓</b> Clear, educational guidance</span></div>
+      </div>
+      <aside class="hero-card" aria-label="ScoreClear principles">
+        <div class="mini-label">A clearer way forward</div>
+        <h2>Your credit journey should never start with a payment or a promise.</h2>
+        <p>Start with basic information and practical habits. You stay in control of your personal data and every financial decision.</p>
+        <div class="metric"><span>Guidance</span><strong>Free</strong></div>
+        <div class="metric"><span>Personal documents on this site</span><b>Not collected</b></div>
+        <div class="metric"><span>Score or approval guarantees</span><b>Never</b></div>
+        <div class="note">ScoreClear is an independent educational and referral platform. Official applications take place on the relevant provider's own website or app.</div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="trust-band"><div class="wrap trust-grid">
+    <div class="trust-item"><span class="trust-icon">✓</span> No fees for guidance</div>
+    <div class="trust-item"><span class="trust-icon">✓</span> No OTPs requested</div>
+    <div class="trust-item"><span class="trust-icon">✓</span> No documents collected</div>
+    <div class="trust-item"><span class="trust-icon">✓</span> Transparent process</div>
+  </div></div>
+
+  <section id="diagnostic">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Free self-check</div><h2>Find a sensible next step for your credit journey.</h2><p>Four short steps. No login, no OTP, no PAN or Aadhaar. Your answers stay in this browser until you choose to open WhatsApp.</p></div>
+      <div class="diagnostic">
+        <div id="quizArea">
+          <div class="progress-top"><span id="stepLabel">STEP 1 OF 4</span><span id="progressPct">25%</span></div><div class="progress"><span id="progressBar"></span></div>
+          <div class="step active" data-step="0">
+            <h3>Where are you with your credit score?</h3><p class="step-intro">Choose the option that best describes your current situation.</p>
+            <div class="choices">
+              <button class="choice" data-group="situation" data-value="New to credit / -1"><span class="radio"></span>New to credit / -1</button>
+              <button class="choice" data-group="situation" data-value="Below 650 / past delay or settled account"><span class="radio"></span>Below 650 / past delay or settled account</button>
+              <button class="choice" data-group="situation" data-value="650–720 / looking to improve"><span class="radio"></span>650–720 / looking to improve</button>
+              <button class="choice" data-group="situation" data-value="Not sure yet"><span class="radio"></span>Not sure yet</button>
+            </div>
+          </div>
+          <div class="step" data-step="1">
+            <h3>What would you like to achieve?</h3><p class="step-intro">This helps shape the educational checklist.</p>
+            <div class="choices">
+              <button class="choice" data-group="goal" data-value="Build my first credit score"><span class="radio"></span>Build my first credit score</button>
+              <button class="choice" data-group="goal" data-value="Recover a low or damaged score"><span class="radio"></span>Recover a low or damaged score</button>
+              <button class="choice" data-group="goal" data-value="Prepare for a future loan or card"><span class="radio"></span>Prepare for a future loan or card</button>
+            </div>
+          </div>
+          <div class="step" data-step="2">
+            <h3>What FD amount feels comfortable to learn about?</h3><p class="step-intro">This is only to understand your preference. Do not create an FD or apply for anything based on this selection alone.</p>
+            <div class="choices">
+              <button class="choice" data-group="fd" data-value="₹2,000–₹5,000"><span class="radio"></span>₹2,000 – ₹5,000</button>
+              <button class="choice" data-group="fd" data-value="₹5,000–₹10,000"><span class="radio"></span>₹5,000 – ₹10,000</button>
+              <button class="choice" data-group="fd" data-value="₹10,000+"><span class="radio"></span>₹10,000+</button>
+              <button class="choice" data-group="fd" data-value="Just learning first"><span class="radio"></span>Just learning first</button>
+            </div>
+          </div>
+          <div class="step" data-step="3">
+            <h3>Would you like to discuss your next step?</h3><p class="step-intro">Name is optional. Your details are not sent anywhere unless you tap the WhatsApp button.</p>
+            <div class="field"><label for="firstName">First name (optional)</label><input id="firstName" type="text" maxlength="40" autocomplete="given-name" placeholder="Your first name"></div>
+            <div class="field"><label>Preferred contact method</label><div class="contact-options"><button type="button" class="selected" data-contact="WhatsApp">WhatsApp</button><button type="button" data-contact="Call">Call</button></div></div>
+            <label class="consent"><input id="consent" type="checkbox"><span>I would like free educational guidance. I understand ScoreClear never asks for OTPs, PAN, Aadhaar or bank documents on this website. I choose to share my selected answers only if I open WhatsApp.</span></label>
+          </div>
+          <div class="step-actions" id="stepActions"><button class="btn btn-outline" id="backBtn" disabled>Back</button><button class="btn btn-primary" id="nextBtn">Continue →</button></div>
+        </div>
+        <div class="result" id="result" aria-live="polite">
+          <div class="kicker">Your personal action checklist</div><h3 id="resultTitle">A practical starting point</h3><p class="result-intro" id="resultIntro"></p>
+          <ul class="result-list" id="resultList"></ul>
+          <div class="result-actions"><a class="btn btn-green" id="waResult" href="#" target="_blank" rel="noopener noreferrer">Continue on WhatsApp →</a><button class="btn btn-outline" id="restartBtn" type="button">Start again</button></div>
+          <p class="privacy-note">Your answers are processed locally in this browser. Nothing is submitted to ScoreClear. WhatsApp opens only when you tap the button, and its own privacy policy then applies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">How ScoreClear works</div><h2>Simple guidance. Your decisions stay yours.</h2><p>No pressure and no claims of instant score repair. Just an understandable route through the basics.</p></div>
+      <div class="steps-grid">
+        <article class="info-card"><div class="number">01</div><h3>Start with a free self-check</h3><p>Share broad, non-sensitive information about your credit situation. No OTP, PAN, Aadhaar or document upload is required.</p></article>
+        <article class="info-card"><div class="number">02</div><h3>Understand your options</h3><p>Learn about credit reports, repayment habits and secured credit products. If you choose to apply, use the provider's official channel.</p></article>
+        <article class="info-card"><div class="number">03</div><h3>Build consistent habits</h3><p>Track due dates, keep balances manageable and review your credit report for errors. Credit outcomes depend on individual circumstances.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="fd-section" id="fd-card">
+    <div class="wrap fd-grid">
+      <div class="fd-copy"><div class="kicker">FD-backed credit cards</div><h2>A secured card may be one way to begin building credit history.</h2><p>Some providers offer credit cards backed by a fixed deposit. The deposit acts as security, and the provider sets the credit limit and eligibility conditions. A secured card is not a shortcut or a guaranteed score improvement.</p>
+        <ul class="fd-points"><li><b class="check">✓</b><span>Some partner options may start with an FD of around ₹2,000, subject to current provider terms and eligibility.</span></li><li><b class="check">✓</b><span>Use the card for planned purchases you can repay in full.</span></li><li><b class="check">✓</b><span>Pay every bill by its due date and keep utilisation low.</span></li><li><b class="check">✓</b><span>Review fees, deposit lock-in, closure rules and reporting terms before applying.</span></li></ul>
+        <a class="btn btn-primary" href="#diagnostic">Check your starting point →</a>
+      </div>
+      <aside class="fd-box"><div class="mini-label">Illustrative starting point</div><div class="fd-amount">₹2,000+</div><strong style="color:var(--navy)">Possible minimum FD on select options</strong><p style="font-size:13px;color:#64748b">Not a universal minimum. Availability, FD amount, credit limit, fees and eligibility are determined by the issuer or partner and may change.</p><div class="note"><strong>Before you apply:</strong> Read the issuer's official terms. ScoreClear does not accept deposits, process applications or decide approvals.</div></aside>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Straight answers</div><h2>Frequently asked questions</h2><p>Clear information, without unrealistic promises.</p></div>
+      <div class="faq-list">
+        <details><summary>Why is ScoreClear free?</summary><p>ScoreClear provides free educational guidance. If you choose to use a partner link or referral route, ScoreClear may receive a referral fee or other compensation from a partner. This does not change the need to review the provider's terms independently.</p></details>
+        <details><summary>Will ScoreClear ask for my OTP, PAN or Aadhaar?</summary><p>No. This website does not ask for or collect OTPs, PAN, Aadhaar, bank statements or identity documents. If you independently choose to apply for a financial product, complete verification only on the official issuer or provider channel after checking that it is genuine.</p></details>
+        <details><summary>Can you guarantee a 750+ CIBIL score or loan approval?</summary><p>No. Nobody can honestly guarantee a particular credit score increase or loan approval. Credit scores and lending decisions depend on credit bureau data, lender policies and your individual credit behaviour and profile.</p></details>
+        <details><summary>How does an FD-backed credit card work?</summary><p>A bank or issuer may issue a secured card against a fixed deposit and set a credit limit linked to that deposit. The FD remains subject to the issuer's lien, terms and conditions. Pay bills on time and understand interest, fees, deposit restrictions and closure conditions before applying.</p></details>
+        <details><summary>Does a secured card automatically fix a low score?</summary><p>No. A secured card may help establish or rebuild a positive repayment record when used responsibly and when the issuer reports the account to credit bureaus. It cannot erase accurate negative history or guarantee a particular result.</p></details>
+        <details><summary>Do you check my actual CIBIL report on this website?</summary><p>No. This self-check is educational and does not access your credit bureau file. Obtain your report directly from an authorised credit bureau or the relevant official service.</p></details>
+      </div>
+      <div class="compliance"><strong>Important disclosure:</strong> ScoreClear is an independent educational and referral platform. It is not a bank, NBFC, credit bureau, credit repair agency or SEBI-registered investment adviser. We do not provide credit-score repair guarantees, score deletion, loan or card approval guarantees, or lending decisions. We do not collect PAN, Aadhaar, bank statements, OTPs or identity documents on this website. Product information is general and may change; always verify current eligibility, fees and terms with the official issuer or partner before applying.</div>
+    </div>
+  </section>
+
+  <div class="cta-strip"><div class="wrap cta-inner"><div><h2>Start with clarity, not a promise.</h2><p>Use the free self-check and decide what makes sense for you.</p></div><a class="btn btn-green" href="#diagnostic">Start Free CIBIL Check →</a></div></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand"><img src="/logo.jpg" alt="ScoreClear logo" width="180" height="64"><p>Free CIBIL guidance. Clear information about credit health, secured cards and responsible credit habits.</p></div>
+      <div class="footer-links"><a href="#how">How it works</a><a href="#diagnostic">Free check</a><a href="#fd-card">FD card guide</a><a href="#faq">FAQ</a><a href="https://www.instagram.com/scoreclear.in/" target="_blank" rel="noopener noreferrer">@scoreclear.in</a></div>
+    </div>
+    <div class="footer-disclaimer">ScoreClear is an independent educational and referral platform, not a bank, NBFC, credit bureau or SEBI-registered investment adviser. No guaranteed CIBIL score increase, score deletion, credit repair or loan/card approval is offered. This website does not collect OTPs, PAN, Aadhaar, bank statements or identity documents. Financial product applications and verification, if any, must take place directly through the official provider's channels. Check all current terms with the issuer before making a decision.</div>
+    <div class="copyright">© <span id="year"></span> ScoreClear · www.scoreclear.in · Free CIBIL Guidance</div>
+  </div>
+</footer>
+<div class="mobile-cta"><a class="btn btn-green" href="#diagnostic">Start Free CIBIL Check →</a></div>
+
+<script>
+(() => {
+  "use strict";
+  // IMPORTANT: Replace this placeholder with your active WhatsApp number, country code included, digits only.
+  const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+  const answers = { situation:"", goal:"", fd:"", contact:"WhatsApp" };
+  let current = 0;
+  const steps = [...document.querySelectorAll(".step")];
+  const progressBar = document.getElementById("progressBar");
+  const stepLabel = document.getElementById("stepLabel");
+  const progressPct = document.getElementById("progressPct");
+  const backBtn = document.getElementById("backBtn");
+  const nextBtn = document.getElementById("nextBtn");
+  const stepActions = document.getElementById("stepActions");
+  const quizArea = document.getElementById("quizArea");
+  const result = document.getElementById("result");
+  const safeText = (value) => String(value || "").replace(/[<>]/g, "").trim().slice(0, 40);
+
+  function renderStep() {
+    steps.forEach((step, i) => step.classList.toggle("active", i === current));
+    const pct = Math.round(((current + 1) / 4) * 100);
+    progressBar.style.width = pct + "%";
+    progressPct.textContent = pct + "%";
+    stepLabel.textContent = `STEP ${current + 1} OF 4`;
+    backBtn.disabled = current === 0;
+    nextBtn.textContent = current === 3 ? "See my checklist →" : "Continue →";
+  }
+  document.querySelectorAll(".choice").forEach(button => {
+    button.addEventListener("click", () => {
+      const group = button.dataset.group;
+      answers[group] = button.dataset.value;
+      document.querySelectorAll(`.choice[data-group="${group}"]`).forEach(item => item.classList.toggle("selected", item === button));
+    });
+  });
+  document.querySelectorAll("[data-contact]").forEach(button => {
+    button.addEventListener("click", () => {
+      answers.contact = button.dataset.contact;
+      document.querySelectorAll("[data-contact]").forEach(item => item.classList.toggle("selected", item === button));
+    });
+  });
+  backBtn.addEventListener("click", () => { if (current > 0) { current--; renderStep(); } });
+  nextBtn.addEventListener("click", () => {
+    if (current < 3) {
+      const required = ["situation", "goal", "fd"][current];
+      if (!answers[required]) { alert("Please select an option to continue."); return; }
+      current++; renderStep(); return;
+    }
+    if (!document.getElementById("consent").checked) { alert("Please confirm the consent statement to view your checklist."); return; }
+    showResult();
+  });
+  function buildChecklist() {
+    const list = [
+      "Pay every credit-card bill and loan EMI on or before its due date. Set reminders or autopay only if you can maintain sufficient balance.",
+      "Keep credit-card utilisation modest. As a general habit, try not to use a large share of your available limit; lower is usually better.",
+      "Avoid multiple loan or card applications in a short period. Each lender's hard inquiry may affect your credit profile.",
+      "Get your credit report from an authorised bureau and check account status, overdue amounts and personal details. Raise disputes with the bureau or lender if something is inaccurate."
+    ];
+    if (answers.situation.includes("New to credit")) {
+      list.unshift("If you have no credit history, learn whether an FD-backed secured card is suitable. Compare issuer terms and confirm bureau reporting before applying.");
+    } else if (answers.situation.includes("Below 650")) {
+      list.unshift("First bring any overdue accounts up to date where possible. Contact the lender to understand the account status; accurate late-payment or settled history cannot simply be deleted.");
+    } else if (answers.situation.includes("650")) {
+      list.unshift("Protect your existing positive history. Review utilisation, payment consistency and any recent enquiries before taking another credit product.");
+    } else {
+      list.unshift("Start by obtaining your own credit report through an authorised bureau. This self-check does not fetch your score.");
+    }
+    if (answers.fd !== "Just learning first") {
+      list.push("You selected " + answers.fd + " as a learning range. Some secured-card options may have a minimum FD around ₹2,000, but issuer requirements and terms vary. Do not commit funds until you verify them directly.");
+    } else {
+      list.push("Learn how a secured card works before committing money. Compare deposit lock-in, credit limit, fees, interest and closure terms.");
+    }
+    list.push("Review your progress over the next 90 days. Credit reporting and score movement take time and are not guaranteed.");
+    return list;
+  }
+  function showResult() {
+    const name = safeText(document.getElementById("firstName").value);
+    document.getElementById("resultTitle").textContent = name ? `${name}, here is your starting checklist` : "Your practical starting checklist";
+    document.getElementById("resultIntro").textContent = `Based on: ${answers.situation}; goal: ${answers.goal}; FD learning range: ${answers.fd}. These are educational steps, not a credit-score prediction.`;
+    const listEl = document.getElementById("resultList");
+    listEl.replaceChildren();
+    buildChecklist().forEach(text => { const li = document.createElement("li"); li.textContent = text; listEl.appendChild(li); });
+    const message = [
+      "Hello ScoreClear, I would like free educational guidance.",
+      name ? "Name: " + name : "",
+      "Credit situation: " + answers.situation,
+      "Goal: " + answers.goal,
+      "FD learning range: " + answers.fd,
+      "Preferred contact: " + answers.contact,
+      "I understand not to share OTP, PAN, Aadhaar or bank documents over chat."
+    ].filter(Boolean).join("\n");
+    const wa = document.getElementById("waResult");
+    wa.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+    if (WHATSAPP_NUMBER.includes("X")) {
+      wa.addEventListener("click", event => { event.preventDefault(); alert("Please set your WhatsApp number in the WHATSAPP_NUMBER setting near the bottom of index.html before publishing."); }, { once:true });
+    }
+    quizArea.classList.add("hidden");
+    result.classList.add("show");
+  }
+  document.getElementById("restartBtn").addEventListener("click", () => {
+    Object.keys(answers).forEach(key => answers[key] = key === "contact" ? "WhatsApp" : "");
+    document.querySelectorAll(".choice").forEach(button => button.classList.remove("selected"));
+    document.querySelectorAll("[data-contact]").forEach(button => button.classList.toggle("selected", button.dataset.contact === "WhatsApp"));
+    document.getElementById("firstName").value = "";
+    document.getElementById("consent").checked = false;
+    result.classList.remove("show"); quizArea.classList.remove("hidden"); current = 0; renderStep();
+  });
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
+  });
+  navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    navLinks.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false");
+  }));
+  document.getElementById("year").textContent = new Date().getFullYear();
+  renderStep();
+})();
+</script>
+</body>
+</html>
